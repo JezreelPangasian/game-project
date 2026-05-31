@@ -1,0 +1,41 @@
+body { 
+    margin: 0; 
+    background: #0b0e14; 
+    color: #a1d6e2; 
+    font-family: 'Segoe UI', sans-serif; 
+    overflow: hidden; 
+}
+
+canvas { 
+    display: block; 
+    background-color: #1a1f2e;
+    width: 100vw;
+    height: 100vh;
+    cursor: crosshair; 
+}
+
+#ui { 
+    position: absolute; 
+    top: 20px; 
+    left: 20px; 
+    pointer-events: none; 
+    user-select: none; 
+}
+
+#char-indicator { 
+    position: absolute; 
+    bottom: 20px; 
+    left: 20px; 
+    font-size: 20px; 
+    color: #fff; 
+    background: rgba(0,0,0,0.5); 
+    padding: 10px; 
+    border-radius: 5px; 
+}
+
+h1 { 
+    margin: 0; 
+    font-size: 24px; 
+    text-transform: uppercase; 
+    letter-spacing: 2px; 
+}
